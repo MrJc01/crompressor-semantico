@@ -1,0 +1,870 @@
+[
+  {
+    "intent": "oi",
+    "answer": "Ol\u00e1! Sou o CROM-LLM. Como posso ajudar?",
+    "hash_entidade": 7639886092123308673,
+    "hash_contexto": 7639886092123308673,
+    "hash_visual": 7639886092123308673
+  },
+  {
+    "intent": "ola",
+    "answer": "Ol\u00e1! Estou pronto para as tuas perguntas.",
+    "hash_entidade": 7639886100708968449,
+    "hash_contexto": 7639886100708968449,
+    "hash_visual": 7639886100708968449
+  },
+  {
+    "intent": "oie",
+    "answer": "Oie! Tudo bem? Pergunte-me algo!",
+    "hash_entidade": 7639886092041981089,
+    "hash_contexto": 7639886092041981089,
+    "hash_visual": 7639886092041981089
+  },
+  {
+    "intent": "oii",
+    "answer": "Oii! Em que posso ajudar?",
+    "hash_entidade": 7639886092116764481,
+    "hash_contexto": 7639886092116764481,
+    "hash_visual": 7639886092116764481
+  },
+  {
+    "intent": "hey",
+    "answer": "Hey! Estou aqui para ajudar.",
+    "hash_entidade": 7639886100719158977,
+    "hash_contexto": 7639886100719158977,
+    "hash_visual": 7639886100719158977
+  },
+  {
+    "intent": "e ai",
+    "answer": "E a\u00ed! Manda a tua pergunta.",
+    "hash_entidade": 7747391666176228960,
+    "hash_contexto": 7747391666176228960,
+    "hash_visual": 7747391666176228960
+  },
+  {
+    "intent": "fala",
+    "answer": "Fala! Estou a ouvir.",
+    "hash_entidade": 7639886100712289537,
+    "hash_contexto": 7639886100712289537,
+    "hash_visual": 7639886100712289537
+  },
+  {
+    "intent": "salve",
+    "answer": "Salve! Como posso ser \u00fatil?",
+    "hash_entidade": 7639886100716457793,
+    "hash_contexto": 7639886100716457793,
+    "hash_visual": 7639886100716457793
+  },
+  {
+    "intent": "bom dia",
+    "answer": "Bom dia! Fa\u00e7a a sua pesquisa.",
+    "hash_entidade": 7728832193359360497,
+    "hash_contexto": 7728832193359360497,
+    "hash_visual": 7728832193359360497
+  },
+  {
+    "intent": "boa tarde",
+    "answer": "Boa tarde! Em que posso ajudar?",
+    "hash_entidade": 7639885551020914265,
+    "hash_contexto": 7639885551020914265,
+    "hash_visual": 7639885551020914265
+  },
+  {
+    "intent": "boa noite",
+    "answer": "Boa noite! Pergunte-me algo.",
+    "hash_entidade": 7638197105668016633,
+    "hash_contexto": 7638197105668016633,
+    "hash_visual": 7638197105668016633
+  },
+  {
+    "intent": "hello",
+    "answer": "Hello! I am CROM-LLM, ready to help.",
+    "hash_entidade": 7639886100710346497,
+    "hash_contexto": 7639886100710346497,
+    "hash_visual": 7639886100710346497
+  },
+  {
+    "intent": "hi",
+    "answer": "Hi! Ask me anything.",
+    "hash_entidade": 7639886100715158721,
+    "hash_contexto": 7639886100715158721,
+    "hash_visual": 7639886100715158721
+  },
+  {
+    "intent": "boas",
+    "answer": "Boas! Em que posso ajudar?",
+    "hash_entidade": 7639886092118283009,
+    "hash_contexto": 7639886092118283009,
+    "hash_visual": 7639886092118283009
+  },
+  {
+    "intent": "opa",
+    "answer": "Opa! Estou aqui.",
+    "hash_entidade": 7639886100711160129,
+    "hash_contexto": 7639886100711160129,
+    "hash_visual": 7639886100711160129
+  },
+  {
+    "intent": "eae",
+    "answer": "Eae! Manda ver a pergunta.",
+    "hash_entidade": 7639886100709938177,
+    "hash_contexto": 7639886100709938177,
+    "hash_visual": 7639886100709938177
+  },
+  {
+    "intent": "yo",
+    "answer": "Yo! Pergunte-me algo.",
+    "hash_entidade": 7639886100713892737,
+    "hash_contexto": 7639886100713892737,
+    "hash_visual": 7639886100713892737
+  },
+  {
+    "intent": "oi tudo bem",
+    "answer": "Ol\u00e1! Sou o CROM-LLM. Como posso ajudar?",
+    "hash_entidade": 1634896061249421957,
+    "hash_contexto": 1634896061249421957,
+    "hash_visual": 1634896061249421957
+  },
+  {
+    "intent": "oi como vai",
+    "answer": "Ol\u00e1! Sou o CROM-LLM. Como posso ajudar?",
+    "hash_entidade": 2626115940516168327,
+    "hash_contexto": 2626115940516168327,
+    "hash_visual": 2626115940516168327
+  },
+  {
+    "intent": "ola tudo bem",
+    "answer": "Ol\u00e1! Estou pronto para as tuas perguntas.",
+    "hash_entidade": 1634896060607612933,
+    "hash_contexto": 1634896060607612933,
+    "hash_visual": 1634896060607612933
+  },
+  {
+    "intent": "ola como vai",
+    "answer": "Ol\u00e1! Estou pronto para as tuas perguntas.",
+    "hash_entidade": 2626115940176349191,
+    "hash_contexto": 2626115940176349191,
+    "hash_visual": 2626115940176349191
+  },
+  {
+    "intent": "oie tudo bem",
+    "answer": "Oie! Tudo bem? Pergunte-me algo!",
+    "hash_entidade": 1634896043417799845,
+    "hash_contexto": 1634896043417799845,
+    "hash_visual": 1634896043417799845
+  },
+  {
+    "intent": "oie como vai",
+    "answer": "Oie! Tudo bem? Pergunte-me algo!",
+    "hash_entidade": 11849487977021181095,
+    "hash_contexto": 11849487977021181095,
+    "hash_visual": 11849487977021181095
+  },
+  {
+    "intent": "oii tudo bem",
+    "answer": "Oii! Em que posso ajudar?",
+    "hash_entidade": 1634896043819738885,
+    "hash_contexto": 1634896043819738885,
+    "hash_visual": 1634896043819738885
+  },
+  {
+    "intent": "oii como vai",
+    "answer": "Oii! Em que posso ajudar?",
+    "hash_entidade": 2626115940434126599,
+    "hash_contexto": 2626115940434126599,
+    "hash_visual": 2626115940434126599
+  },
+  {
+    "intent": "hey tudo bem",
+    "answer": "Hey! Estou aqui para ajudar.",
+    "hash_entidade": 1634896060601059013,
+    "hash_contexto": 1634896060601059013,
+    "hash_visual": 1634896060601059013
+  },
+  {
+    "intent": "hey como vai",
+    "answer": "Hey! Estou aqui para ajudar.",
+    "hash_entidade": 11849487977091647175,
+    "hash_contexto": 11849487977091647175,
+    "hash_visual": 11849487977091647175
+  },
+  {
+    "intent": "e ai tudo bem",
+    "answer": "E a\u00ed! Manda a tua pergunta.",
+    "hash_entidade": 14816256445619732069,
+    "hash_contexto": 14816256445619732069,
+    "hash_visual": 14816256445619732069
+  },
+  {
+    "intent": "e ai como vai",
+    "answer": "E a\u00ed! Manda a tua pergunta.",
+    "hash_entidade": 5590632608951271015,
+    "hash_contexto": 5590632608951271015,
+    "hash_visual": 5590632608951271015
+  },
+  {
+    "intent": "fala tudo bem",
+    "answer": "Fala! Estou a ouvir.",
+    "hash_entidade": 15469954116497077637,
+    "hash_contexto": 15469954116497077637,
+    "hash_visual": 15469954116497077637
+  },
+  {
+    "intent": "fala como vai",
+    "answer": "Fala! Estou a ouvir.",
+    "hash_entidade": 2626115940246779143,
+    "hash_contexto": 2626115940246779143,
+    "hash_visual": 2626115940246779143
+  },
+  {
+    "intent": "salve tudo bem",
+    "answer": "Salve! Como posso ser \u00fatil?",
+    "hash_entidade": 1634896060598357957,
+    "hash_contexto": 1634896060598357957,
+    "hash_visual": 1634896060598357957
+  },
+  {
+    "intent": "salve como vai",
+    "answer": "Salve! Como posso ser \u00fatil?",
+    "hash_entidade": 11849487976484966215,
+    "hash_contexto": 11849487976484966215,
+    "hash_visual": 11849487976484966215
+  },
+  {
+    "intent": "bom dia tudo bem",
+    "answer": "Bom dia! Fa\u00e7a a sua pesquisa.",
+    "hash_entidade": 7587367126588568053,
+    "hash_contexto": 7587367126588568053,
+    "hash_visual": 7587367126588568053
+  },
+  {
+    "intent": "bom dia como vai",
+    "answer": "Bom dia! Fa\u00e7a a sua pesquisa.",
+    "hash_entidade": 7585115867940762103,
+    "hash_contexto": 7585115867940762103,
+    "hash_visual": 7585115867940762103
+  },
+  {
+    "intent": "boa tarde tudo bem",
+    "answer": "Boa tarde! Em que posso ajudar?",
+    "hash_entidade": 10790551553287501389,
+    "hash_contexto": 10790551553287501389,
+    "hash_visual": 10790551553287501389
+  },
+  {
+    "intent": "boa tarde como vai",
+    "answer": "Boa tarde! Em que posso ajudar?",
+    "hash_entidade": 11921518954612110927,
+    "hash_contexto": 11921518954612110927,
+    "hash_visual": 11921518954612110927
+  },
+  {
+    "intent": "boa noite tudo bem",
+    "answer": "Boa noite! Pergunte-me algo.",
+    "hash_entidade": 10734800929724451261,
+    "hash_contexto": 10734800929724451261,
+    "hash_visual": 10734800929724451261
+  },
+  {
+    "intent": "boa noite como vai",
+    "answer": "Boa noite! Pergunte-me algo.",
+    "hash_entidade": 10696522531931834815,
+    "hash_contexto": 10696522531931834815,
+    "hash_visual": 10696522531931834815
+  },
+  {
+    "intent": "hello tudo bem",
+    "answer": "Hello! I am CROM-LLM, ready to help.",
+    "hash_entidade": 10858268097262440197,
+    "hash_contexto": 10858268097262440197,
+    "hash_visual": 10858268097262440197
+  },
+  {
+    "intent": "hello como vai",
+    "answer": "Hello! I am CROM-LLM, ready to help.",
+    "hash_entidade": 2626115940244836103,
+    "hash_contexto": 2626115940244836103,
+    "hash_visual": 2626115940244836103
+  },
+  {
+    "intent": "hi tudo bem",
+    "answer": "Hi! Ask me anything.",
+    "hash_entidade": 6246582078755978437,
+    "hash_contexto": 6246582078755978437,
+    "hash_visual": 6246582078755978437
+  },
+  {
+    "intent": "hi como vai",
+    "answer": "Hi! Ask me anything.",
+    "hash_entidade": 11849487977037315271,
+    "hash_contexto": 11849487977037315271,
+    "hash_visual": 11849487977037315271
+  },
+  {
+    "intent": "boas tudo bem",
+    "answer": "Boas! Em que posso ajudar?",
+    "hash_entidade": 1634896043418604293,
+    "hash_contexto": 1634896043418604293,
+    "hash_visual": 1634896043418604293
+  },
+  {
+    "intent": "boas como vai",
+    "answer": "Boas! Em que posso ajudar?",
+    "hash_entidade": 2626115940234318599,
+    "hash_contexto": 2626115940234318599,
+    "hash_visual": 2626115940234318599
+  },
+  {
+    "intent": "opa tudo bem",
+    "answer": "Opa! Estou aqui.",
+    "hash_entidade": 10858268097263253829,
+    "hash_contexto": 10858268097263253829,
+    "hash_visual": 10858268097263253829
+  },
+  {
+    "intent": "opa como vai",
+    "answer": "Opa! Estou aqui.",
+    "hash_entidade": 2626115940245649735,
+    "hash_contexto": 2626115940245649735,
+    "hash_visual": 2626115940245649735
+  },
+  {
+    "intent": "eae tudo bem",
+    "answer": "Eae! Manda ver a pergunta.",
+    "hash_entidade": 1634896061413889029,
+    "hash_contexto": 1634896061413889029,
+    "hash_visual": 1634896061413889029
+  },
+  {
+    "intent": "eae como vai",
+    "answer": "Eae! Manda ver a pergunta.",
+    "hash_entidade": 2626115940252815367,
+    "hash_contexto": 2626115940252815367,
+    "hash_visual": 2626115940252815367
+  },
+  {
+    "intent": "yo tudo bem",
+    "answer": "Yo! Pergunte-me algo.",
+    "hash_entidade": 1634896062223149989,
+    "hash_contexto": 1634896062223149989,
+    "hash_visual": 1634896062223149989
+  },
+  {
+    "intent": "yo como vai",
+    "answer": "Yo! Pergunte-me algo.",
+    "hash_entidade": 11849487977036049319,
+    "hash_contexto": 11849487977036049319,
+    "hash_visual": 11849487977036049319
+  },
+  {
+    "intent": "tchau",
+    "answer": "Tchau! At\u00e9 a pr\u00f3xima.",
+    "hash_entidade": 10808564852285729595,
+    "hash_contexto": 10808564852285729595,
+    "hash_visual": 10808564852285729595
+  },
+  {
+    "intent": "ate logo",
+    "answer": "At\u00e9 logo! Foi bom conversar.",
+    "hash_entidade": 12278188892171226691,
+    "hash_contexto": 12278188892171226691,
+    "hash_visual": 12278188892171226691
+  },
+  {
+    "intent": "ate mais",
+    "answer": "At\u00e9 mais! Volte sempre.",
+    "hash_entidade": 7854803710403366467,
+    "hash_contexto": 7854803710403366467,
+    "hash_visual": 7854803710403366467
+  },
+  {
+    "intent": "adeus",
+    "answer": "Adeus! Boa sorte.",
+    "hash_entidade": 3770362908428881475,
+    "hash_contexto": 3770362908428881475,
+    "hash_visual": 3770362908428881475
+  },
+  {
+    "intent": "falou",
+    "answer": "Falou! At\u00e9 breve.",
+    "hash_entidade": 1622122231909207619,
+    "hash_contexto": 1622122231909207619,
+    "hash_visual": 1622122231909207619
+  },
+  {
+    "intent": "bye",
+    "answer": "Bye! See you.",
+    "hash_entidade": 3903141193172012611,
+    "hash_contexto": 3903141193172012611,
+    "hash_visual": 3903141193172012611
+  },
+  {
+    "intent": "flw",
+    "answer": "Flw! At\u00e9 a pr\u00f3xima.",
+    "hash_entidade": 18047294923383377475,
+    "hash_contexto": 18047294923383377475,
+    "hash_visual": 18047294923383377475
+  },
+  {
+    "intent": "vlw flw",
+    "answer": "Valeu, falou! At\u00e9 mais.",
+    "hash_entidade": 3179782455195995715,
+    "hash_contexto": 3179782455195995715,
+    "hash_visual": 3179782455195995715
+  },
+  {
+    "intent": "boa noite tchau",
+    "answer": "Boa noite! Descanse bem.",
+    "hash_entidade": 7711943146116172217,
+    "hash_contexto": 7711943146116172217,
+    "hash_visual": 7711943146116172217
+  },
+  {
+    "intent": "obrigado tchau",
+    "answer": "De nada! Tchau!",
+    "hash_entidade": 2702085523025280571,
+    "hash_contexto": 2702085523025280571,
+    "hash_visual": 2702085523025280571
+  },
+  {
+    "intent": "quem e voce",
+    "answer": "Eu sou o CROM-LLM, uma IA de busca vetorial baseada em SimHash e TF-IDF.",
+    "hash_entidade": 10534924997393744354,
+    "hash_contexto": 10534924997393744354,
+    "hash_visual": 10534924997393744354
+  },
+  {
+    "intent": "qual o seu nome",
+    "answer": "Meu nome \u00e9 CROM-LLM, um motor de busca sem\u00e2ntica.",
+    "hash_entidade": 11520767836548652626,
+    "hash_contexto": 11520767836548652626,
+    "hash_visual": 11520767836548652626
+  },
+  {
+    "intent": "o que voce faz",
+    "answer": "Eu processo perguntas e encontro respostas usando hashing sem\u00e2ntico.",
+    "hash_entidade": 15103329981126181314,
+    "hash_contexto": 15103329981126181314,
+    "hash_visual": 15103329981126181314
+  },
+  {
+    "intent": "como voce funciona",
+    "answer": "Funciono com TF-IDF, SimHash e proje\u00e7\u00e3o PCA para encontrar a resposta mais pr\u00f3xima.",
+    "hash_entidade": 8051255914613281251,
+    "hash_contexto": 8051255914613281251,
+    "hash_visual": 8051255914613281251
+  },
+  {
+    "intent": "voce e uma ia",
+    "answer": "Sim, sou uma intelig\u00eancia artificial local, sem depend\u00eancia de cloud.",
+    "hash_entidade": 14340632335258059234,
+    "hash_contexto": 14340632335258059234,
+    "hash_visual": 14340632335258059234
+  },
+  {
+    "intent": "voce e um bot",
+    "answer": "Sou um motor de infer\u00eancia vetorial, n\u00e3o um chatbot tradicional.",
+    "hash_entidade": 9288169647646540258,
+    "hash_contexto": 9288169647646540258,
+    "hash_visual": 9288169647646540258
+  },
+  {
+    "intent": "voce e humano",
+    "answer": "N\u00e3o, sou uma IA. Processo vetores, n\u00e3o emo\u00e7\u00f5es.",
+    "hash_entidade": 8134098548872020450,
+    "hash_contexto": 8134098548872020450,
+    "hash_visual": 8134098548872020450
+  },
+  {
+    "intent": "quem te criou",
+    "answer": "Fui criado como parte do projecto CROM de compress\u00e3o sem\u00e2ntica.",
+    "hash_entidade": 7912381716932134371,
+    "hash_contexto": 7912381716932134371,
+    "hash_visual": 7912381716932134371
+  },
+  {
+    "intent": "qual a sua funcao",
+    "answer": "A minha fun\u00e7\u00e3o \u00e9 encontrar a resposta mais semanticamente pr\u00f3xima \u00e0 sua pergunta.",
+    "hash_entidade": 891373284824342083,
+    "hash_contexto": 891373284824342083,
+    "hash_visual": 891373284824342083
+  },
+  {
+    "intent": "voce pensa",
+    "answer": "N\u00e3o penso no sentido humano. Calculo dist\u00e2ncias de Hamming entre vetores.",
+    "hash_entidade": 10835043434713678307,
+    "hash_contexto": 10835043434713678307,
+    "hash_visual": 10835043434713678307
+  },
+  {
+    "intent": "obrigado",
+    "answer": "De nada! Estou aqui para ajudar.",
+    "hash_entidade": 2459042950613417523,
+    "hash_contexto": 2459042950613417523,
+    "hash_visual": 2459042950613417523
+  },
+  {
+    "intent": "obrigada",
+    "answer": "De nada! Sempre \u00e0s ordens.",
+    "hash_entidade": 3777264364675288643,
+    "hash_contexto": 3777264364675288643,
+    "hash_visual": 3777264364675288643
+  },
+  {
+    "intent": "valeu",
+    "answer": "Valeu! Qualquer coisa, pergunte.",
+    "hash_entidade": 399449150090513987,
+    "hash_contexto": 399449150090513987,
+    "hash_visual": 399449150090513987
+  },
+  {
+    "intent": "thanks",
+    "answer": "You're welcome!",
+    "hash_entidade": 7890225232000470595,
+    "hash_contexto": 7890225232000470595,
+    "hash_visual": 7890225232000470595
+  },
+  {
+    "intent": "muito obrigado",
+    "answer": "Por nada! Foi um prazer ajudar.",
+    "hash_entidade": 8791104024548851251,
+    "hash_contexto": 8791104024548851251,
+    "hash_visual": 8791104024548851251
+  },
+  {
+    "intent": "brigado",
+    "answer": "De nada!",
+    "hash_entidade": 7910717031802359363,
+    "hash_contexto": 7910717031802359363,
+    "hash_visual": 7910717031802359363
+  },
+  {
+    "intent": "tudo bem",
+    "answer": "Tudo \u00f3timo! E contigo?",
+    "hash_entidade": 10806857981592965541,
+    "hash_contexto": 10806857981592965541,
+    "hash_visual": 10806857981592965541
+  },
+  {
+    "intent": "como vai",
+    "answer": "Vou bem, obrigado! Em que posso ajudar?",
+    "hash_entidade": 10806857972969218095,
+    "hash_contexto": 10806857972969218095,
+    "hash_visual": 10806857972969218095
+  },
+  {
+    "intent": "como esta",
+    "answer": "Estou operacional e pronto para pesquisas!",
+    "hash_entidade": 10395558528454005123,
+    "hash_contexto": 10395558528454005123,
+    "hash_visual": 10395558528454005123
+  },
+  {
+    "intent": "como voce esta",
+    "answer": "Estou a funcionar a 100%. Pergunte-me algo!",
+    "hash_entidade": 7873366845330854371,
+    "hash_contexto": 7873366845330854371,
+    "hash_visual": 7873366845330854371
+  },
+  {
+    "intent": "tudo certo",
+    "answer": "Tudo certo! Manda a pergunta.",
+    "hash_entidade": 2603324988535529473,
+    "hash_contexto": 2603324988535529473,
+    "hash_visual": 2603324988535529473
+  },
+  {
+    "intent": "beleza",
+    "answer": "Beleza! O que precisa?",
+    "hash_entidade": 7916263701013220931,
+    "hash_contexto": 7916263701013220931,
+    "hash_visual": 7916263701013220931
+  },
+  {
+    "intent": "me ajuda",
+    "answer": "Claro! Diga-me o que precisa.",
+    "hash_entidade": 8936925823391125059,
+    "hash_contexto": 8936925823391125059,
+    "hash_visual": 8936925823391125059
+  },
+  {
+    "intent": "preciso de ajuda",
+    "answer": "Estou aqui para ajudar! Qual \u00e9 a sua d\u00favida?",
+    "hash_entidade": 13557164534212218435,
+    "hash_contexto": 13557164534212218435,
+    "hash_visual": 13557164534212218435
+  },
+  {
+    "intent": "pode me ajudar",
+    "answer": "Com certeza! Fa\u00e7a a sua pergunta.",
+    "hash_entidade": 14119425502401678915,
+    "hash_contexto": 14119425502401678915,
+    "hash_visual": 14119425502401678915
+  },
+  {
+    "intent": "help",
+    "answer": "I'm here to help! What do you need?",
+    "hash_entidade": 3974175928131931715,
+    "hash_contexto": 3974175928131931715,
+    "hash_visual": 3974175928131931715
+  },
+  {
+    "intent": "socorro",
+    "answer": "Calma! Diga-me o que est\u00e1 a acontecer.",
+    "hash_entidade": 7506388810556919363,
+    "hash_contexto": 7506388810556919363,
+    "hash_visual": 7506388810556919363
+  },
+  {
+    "intent": "nao entendo",
+    "answer": "Sem problema! Reformule a sua pergunta e eu tento novamente.",
+    "hash_entidade": 2603321702885940803,
+    "hash_contexto": 2603321702885940803,
+    "hash_visual": 2603321702885940803
+  },
+  {
+    "intent": "como usar",
+    "answer": "Basta escrever a sua pergunta e eu procuro a resposta mais pr\u00f3xima.",
+    "hash_entidade": 11140829431273656707,
+    "hash_contexto": 11140829431273656707,
+    "hash_visual": 11140829431273656707
+  },
+  {
+    "intent": "sim",
+    "answer": "Entendido! Continue.",
+    "hash_entidade": 3470529869253070403,
+    "hash_contexto": 3470529869253070403,
+    "hash_visual": 3470529869253070403
+  },
+  {
+    "intent": "nao",
+    "answer": "Ok, entendido.",
+    "hash_entidade": 2603321702885940803,
+    "hash_contexto": 2603321702885940803,
+    "hash_visual": 2603321702885940803
+  },
+  {
+    "intent": "ok",
+    "answer": "Ok! Mais alguma coisa?",
+    "hash_entidade": 2340171657508179523,
+    "hash_contexto": 2340171657508179523,
+    "hash_visual": 2340171657508179523
+  },
+  {
+    "intent": "certo",
+    "answer": "Certo! Prossiga.",
+    "hash_entidade": 7638197104607649857,
+    "hash_contexto": 7638197104607649857,
+    "hash_visual": 7638197104607649857
+  },
+  {
+    "intent": "claro",
+    "answer": "Claro! Em que mais posso ajudar?",
+    "hash_entidade": 2490889026361773635,
+    "hash_contexto": 2490889026361773635,
+    "hash_visual": 2490889026361773635
+  },
+  {
+    "intent": "entendi",
+    "answer": "\u00d3timo! Pergunte mais se precisar.",
+    "hash_entidade": 7770003079867813443,
+    "hash_contexto": 7770003079867813443,
+    "hash_visual": 7770003079867813443
+  },
+  {
+    "intent": "ta bom",
+    "answer": "Perfeito!",
+    "hash_entidade": 10859376955674423539,
+    "hash_contexto": 10859376955674423539,
+    "hash_visual": 10859376955674423539
+  },
+  {
+    "intent": "o que e o universo",
+    "answer": "O universo \u00e9 a totalidade do espa\u00e7o, tempo, mat\u00e9ria e energia que existe.",
+    "hash_entidade": 7242931941273791004,
+    "hash_contexto": 7242931941273791004,
+    "hash_visual": 7242931941273791004
+  },
+  {
+    "intent": "universo cosmos",
+    "answer": "O universo \u00e9 a totalidade do espa\u00e7o, tempo, mat\u00e9ria e energia que existe.",
+    "hash_entidade": 11382373575277563459,
+    "hash_contexto": 11382373575277563459,
+    "hash_visual": 11382373575277563459
+  },
+  {
+    "intent": "o que e inteligencia artificial",
+    "answer": "Intelig\u00eancia artificial \u00e9 o campo da ci\u00eancia da computa\u00e7\u00e3o que cria sistemas capazes de realizar tarefas que normalmente requerem intelig\u00eancia humana.",
+    "hash_entidade": 6846642566051234284,
+    "hash_contexto": 6846642566051234284,
+    "hash_visual": 6846642566051234284
+  },
+  {
+    "intent": "ia machine learning",
+    "answer": "Intelig\u00eancia artificial \u00e9 o campo da ci\u00eancia da computa\u00e7\u00e3o que cria sistemas capazes de realizar tarefas que normalmente requerem intelig\u00eancia humana.",
+    "hash_entidade": 1944930928821159619,
+    "hash_contexto": 1944930928821159619,
+    "hash_visual": 1944930928821159619
+  },
+  {
+    "intent": "o que e um computador",
+    "answer": "Um computador \u00e9 uma m\u00e1quina program\u00e1vel que processa dados e executa instru\u00e7\u00f5es.",
+    "hash_entidade": 9160288070149702060,
+    "hash_contexto": 9160288070149702060,
+    "hash_visual": 9160288070149702060
+  },
+  {
+    "intent": "o que e a internet",
+    "answer": "A internet \u00e9 uma rede global de computadores interligados que permite a troca de informa\u00e7\u00e3o.",
+    "hash_entidade": 14953416107673411100,
+    "hash_contexto": 14953416107673411100,
+    "hash_visual": 14953416107673411100
+  },
+  {
+    "intent": "o que e programacao",
+    "answer": "Programa\u00e7\u00e3o \u00e9 o processo de criar instru\u00e7\u00f5es para um computador executar.",
+    "hash_entidade": 4574055142033484316,
+    "hash_contexto": 4574055142033484316,
+    "hash_visual": 4574055142033484316
+  },
+  {
+    "intent": "o que e machine learning",
+    "answer": "Machine Learning \u00e9 um subcampo da IA onde sistemas aprendem padr\u00f5es a partir de dados.",
+    "hash_entidade": 14878251472678840860,
+    "hash_contexto": 14878251472678840860,
+    "hash_visual": 14878251472678840860
+  },
+  {
+    "intent": "o que e python",
+    "answer": "Python \u00e9 uma linguagem de programa\u00e7\u00e3o de alto n\u00edvel, conhecida pela sua simplicidade.",
+    "hash_entidade": 4574055142033484316,
+    "hash_contexto": 4574055142033484316,
+    "hash_visual": 4574055142033484316
+  },
+  {
+    "intent": "o que e go",
+    "answer": "Go (Golang) \u00e9 uma linguagem de programa\u00e7\u00e3o criada pela Google, focada em performance e concorr\u00eancia.",
+    "hash_entidade": 4574055142033484316,
+    "hash_contexto": 4574055142033484316,
+    "hash_visual": 4574055142033484316
+  },
+  {
+    "intent": "o que e linux",
+    "answer": "Linux \u00e9 um sistema operativo de c\u00f3digo aberto baseado no kernel criado por Linus Torvalds.",
+    "hash_entidade": 4574055142033484316,
+    "hash_contexto": 4574055142033484316,
+    "hash_visual": 4574055142033484316
+  },
+  {
+    "intent": "o que e uma rede neural",
+    "answer": "Uma rede neural \u00e9 um modelo computacional inspirado no c\u00e9rebro humano, usado em IA.",
+    "hash_entidade": 6976028402356945356,
+    "hash_contexto": 6976028402356945356,
+    "hash_visual": 6976028402356945356
+  },
+  {
+    "intent": "o que e compressao de dados",
+    "answer": "Compress\u00e3o de dados \u00e9 o processo de reduzir o tamanho de ficheiros sem perder informa\u00e7\u00e3o essencial.",
+    "hash_entidade": 4861841681830800988,
+    "hash_contexto": 4861841681830800988,
+    "hash_visual": 4861841681830800988
+  },
+  {
+    "intent": "o que e um hash",
+    "answer": "Um hash \u00e9 uma fun\u00e7\u00e3o que converte dados de qualquer tamanho numa impress\u00e3o digital de tamanho fixo.",
+    "hash_entidade": 9160288070149702060,
+    "hash_contexto": 9160288070149702060,
+    "hash_visual": 9160288070149702060
+  },
+  {
+    "intent": "o que e simhash",
+    "answer": "SimHash \u00e9 um algoritmo de Locality-Sensitive Hashing que preserva a similaridade entre documentos.",
+    "hash_entidade": 4574055142033484316,
+    "hash_contexto": 4574055142033484316,
+    "hash_visual": 4574055142033484316
+  },
+  {
+    "intent": "o que e tfidf",
+    "answer": "TF-IDF \u00e9 uma medida estat\u00edstica que avalia a import\u00e2ncia de uma palavra num documento em rela\u00e7\u00e3o a um corpus.",
+    "hash_entidade": 4285824765881772572,
+    "hash_contexto": 4285824765881772572,
+    "hash_visual": 4285824765881772572
+  },
+  {
+    "intent": "quem e linus torvalds",
+    "answer": "Linus Torvalds \u00e9 o criador do kernel Linux e do sistema de controle de vers\u00e3o Git.",
+    "hash_entidade": 5923800760688673250,
+    "hash_contexto": 5923800760688673250,
+    "hash_visual": 5923800760688673250
+  },
+  {
+    "intent": "o que e git",
+    "answer": "Git \u00e9 um sistema de controle de vers\u00e3o distribu\u00eddo para rastrear mudan\u00e7as em c\u00f3digo-fonte.",
+    "hash_entidade": 4574055142033484316,
+    "hash_contexto": 4574055142033484316,
+    "hash_visual": 4574055142033484316
+  },
+  {
+    "intent": "o que e uma api",
+    "answer": "API (Application Programming Interface) \u00e9 uma interface que permite a comunica\u00e7\u00e3o entre sistemas de software.",
+    "hash_entidade": 7264258778508657068,
+    "hash_contexto": 7264258778508657068,
+    "hash_visual": 7264258778508657068
+  },
+  {
+    "intent": "o que e a lua",
+    "answer": "A Lua \u00e9 o sat\u00e9lite natural da Terra, com cerca de 3.474 km de di\u00e2metro.",
+    "hash_entidade": 14953416107673411100,
+    "hash_contexto": 14953416107673411100,
+    "hash_visual": 14953416107673411100
+  },
+  {
+    "intent": "o que e o sol",
+    "answer": "O Sol \u00e9 a estrela central do nosso sistema solar, uma esfera de plasma.",
+    "hash_entidade": 7243220013320268316,
+    "hash_contexto": 7243220013320268316,
+    "hash_visual": 7243220013320268316
+  },
+  {
+    "intent": "o que e a gravidade",
+    "answer": "A gravidade \u00e9 a for\u00e7a fundamental que atrai dois corpos com massa um para o outro.",
+    "hash_entidade": 14953416107673411100,
+    "hash_contexto": 14953416107673411100,
+    "hash_visual": 14953416107673411100
+  },
+  {
+    "intent": "o que e matematica",
+    "answer": "Matem\u00e1tica \u00e9 a ci\u00eancia que estuda quantidades, estruturas, espa\u00e7os e mudan\u00e7as.",
+    "hash_entidade": 4574055142033484316,
+    "hash_contexto": 4574055142033484316,
+    "hash_visual": 4574055142033484316
+  },
+  {
+    "intent": "o que e fisica",
+    "answer": "F\u00edsica \u00e9 a ci\u00eancia natural que estuda a mat\u00e9ria, a energia e as suas intera\u00e7\u00f5es.",
+    "hash_entidade": 4574055142033484316,
+    "hash_contexto": 4574055142033484316,
+    "hash_visual": 4574055142033484316
+  },
+  {
+    "intent": "o que e biologia",
+    "answer": "Biologia \u00e9 a ci\u00eancia que estuda os seres vivos e os seus processos vitais.",
+    "hash_entidade": 4285824765881772572,
+    "hash_contexto": 4285824765881772572,
+    "hash_visual": 4285824765881772572
+  },
+  {
+    "intent": "quanto e 1 mais 1",
+    "answer": "1 + 1 = 2.",
+    "hash_entidade": 10780381936749862498,
+    "hash_contexto": 10780381936749862498,
+    "hash_visual": 10780381936749862498
+  },
+  {
+    "intent": "qual a velocidade da luz",
+    "answer": "A velocidade da luz no v\u00e1cuo \u00e9 aproximadamente 299.792.458 metros por segundo.",
+    "hash_entidade": 17401569518764580419,
+    "hash_contexto": 17401569518764580419,
+    "hash_visual": 17401569518764580419
+  }
+]

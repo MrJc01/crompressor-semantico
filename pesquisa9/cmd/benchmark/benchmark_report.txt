@@ -1,0 +1,26 @@
+======================================================
+🏆 CROM-LLM V9 — Gauntlet de Benchmarks Automatizado
+======================================================
+[+] Pesos carregados: /home/j/Documentos/GitHub/crom/crompressor-semantico/pesquisa9/cmd/crom-chat/crom_brain.weights | vocab=1022 params=374014
+[OK] Modelo carregado. Vocab: 1022, Parâmetros: ~374K
+
+>> Categoria: Factuais (Precisão)
+   [ 82.98ms] a gravidade é        → a força que que permite a troca é a arte
+   [ 80.25ms] o universo tem       → a chance de um evento numa essencial para a a
+   [ 81.71ms] o sol converte       → hidrogénio em energia desportivo internacional publicou a arquitectura é a
+
+>> Categoria: Identidade (Consistência)
+   [ 80.16ms] eu sou o crom        → foi criado como um projecto militar chamado arpanet. previsões. específicos.
+   [ 87.93ms] o meu nome           → é crom e contribuiu para a e a a a
+   [ 74.50ms] fui criado como      → um projecto militar chamado arpanet. computadores teoria que transformou a
+
+>> Categoria: Tecnologia (Conhecimento)
+   [ 76.12ms] python é uma         → linguagem de programação incandescente. e via que transformou a comunicação
+   [ 79.63ms] linux é um           → sistema operativo controle de versão distribuído para a engenharia eléctrica.
+   [ 71.82ms] a internet foi       → a cada e os a a engenharia a a galáxia
+
+>> Categoria: OOD / Inéditos (Generalização)
+   [ 80.74ms] como fazer bolo      → desportivo internacional permite a galáxia a a é a a
+   [ 79.80ms] receita de sopa      → galáxia no ip é a teoria da química a internet
+   [ 88.26ms] quantos anos tens    → a energia json. é obtida a psicologia é a ciência
+
